@@ -1,0 +1,7 @@
+{
+  "name": "Legal Metrology Compliance Checker",
+  "description": "Scans packaged commodity label images and verifies statutory declarations against the Legal Metrology (Packaged Commodities) Rules, 2011.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
